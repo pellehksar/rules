@@ -155,6 +155,14 @@ DOMAIN-SUFFIX,dns.weixin.qq.com
 DOMAIN-SUFFIX,short.weixin.qq.com
 DOMAIN-SUFFIX,umid.daily.alibaba.net
 DOMAIN-SUFFIX,mobilegw.stable.alipay.net
+DOMAIN-KEYWORD,mirror
+DOMAIN-SUFFIX,card.e.189.cn
+DOMAIN-SUFFIX,passport.bilibili.com
+IP-ASN,63838,no-resolve
+IP-ASN,137697,no-resolve
+IP-ASN,4808,no-resolve
+
+
 
 
 

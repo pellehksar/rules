@@ -2,7 +2,8 @@ DOMAIN-KEYWORD,alicdn
 DOMAIN-KEYWORD,bilibili
 DOMAIN-KEYWORD,wechat
 DOMAIN-KEYWORD,tencent
-DOMAIN-SUFFIX,qianwen.com,DIRECT
-DOMAIN-SUFFIX,myquark.cn,DIRECT
-DOMAIN-SUFFIX,quark.cn,DIRECT
+DOMAIN-SUFFIX,qianwen.com
+DOMAIN-SUFFIX,myquark.cn
+DOMAIN-SUFFIX,quark.cn
 DOMAIN-SUFFIX,deepseek.com
+DOMAIN-SUFFIX,goofish.com

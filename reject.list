@@ -161,6 +161,17 @@ DOMAIN-SUFFIX,passport.bilibili.com
 IP-ASN,63838,no-resolve
 IP-ASN,137697,no-resolve
 IP-ASN,4808,no-resolve
+DOMAIN-SUFFIX,ut.taobao.com
+DOMAIN,h-adashx.ut.taobao.com
+DOMAIN,mdap.alipay.com
+DOMAIN,loggw-ex.alipay.com
+DOMAIN,abtest.alibaba.com
+DOMAIN,alivc-aio.cn-hangzhou.dualstack.log.aliyuncs.com
+DOMAIN-SUFFIX,log.aliyuncs.com
+DOMAIN-SUFFIX,mmstat.com
+DOMAIN-SUFFIX,umeng.com
+DOMAIN-SUFFIX,umengcloud.com
+
 
 
 

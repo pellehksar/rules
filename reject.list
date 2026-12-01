@@ -161,6 +161,9 @@ DOMAIN-SUFFIX,log.aliyuncs.com
 DOMAIN-SUFFIX,mmstat.com
 DOMAIN-SUFFIX,umeng.com
 DOMAIN-SUFFIX,umengcloud.com
+DOMAIN-SUFFIX,passport.bilibili.cn
+DOMAIN-SUFFIX,passport.bilibili.com.cn
+IP-CIDR,113.240.104.58/32,no-resolve
 
 
 
